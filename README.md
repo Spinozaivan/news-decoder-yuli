@@ -55,7 +55,7 @@
 **方式二：装成 agent skill**
 
 ```bash
-git clone https://github.com/<you>/news-decoder-yuli ~/.agents/skills/news-decoder-yuli
+git clone https://github.com/Spinozaivan/news-decoder-yuli.git ~/.agents/skills/news-decoder-yuli
 ```
 
 然后在对话里说「这条新闻看不懂，用七问拆一下」。
